@@ -1,0 +1,6 @@
+---
+alwaysApply: true
+---
+Build a simple Weather App that fetches real-time weather data,  
+displays it via Jetpack Compose UI,  
+and uses ViewModel + Repository architecture.
